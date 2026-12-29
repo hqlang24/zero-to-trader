@@ -1,5 +1,7 @@
 # 从零开始的交易员
 
+**中文** · [English](README.en.md)
+
 **一个从 0 学期货的像素小游戏。不用懂任何术语，会走路、会点鼠标就能玩。**
 
 ### ▶ [点这里直接开始玩](https://hqlang24.github.io/zero-to-trader/)
