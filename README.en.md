@@ -8,7 +8,7 @@
 
 Free. Nothing to download, no sign-up.
 
-> **Note:** the game itself is currently in Chinese only.
+> **Language:** switch between 中文 and English any time with the 「中文 / EN」 button (on the start screen, in the dream, or in Settings). The start screen, the whole dream, the knowledge tree, Abu's blackboard and the trade desk are in English; the town story in chapters one and two is still in Chinese for now.
 
 ![The last-train platform in the dream, where Abu the cat conductor is waiting](docs/dream.png)
 
